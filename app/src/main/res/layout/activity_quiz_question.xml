@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Deck Title Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        android:layout_marginTop="16dp">
+
+        <View
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/deck_icon_background"
+            android:layout_marginEnd="12dp" />
+
+        <TextView
+            android:id="@+id/tvDeckTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Osmanlı Tarihi"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Question Progress Section -->
+    <TextView
+        android:id="@+id/tvQuestionProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Soru 3 / 10"
+        android:textColor="#A0AEC0"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@style/CustomProgressBar"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginBottom="32dp"
+        android:progress="30"
+        android:max="100" />
+
+    <!-- Question Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/question_card_background"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:id="@+id/tvQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Osmanlı Padişahlarından hangisi 1453 yılında İstanbul'u fethetmiştir?"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:lineSpacingMultiplier="1.2"
+            android:gravity="start" />
+
+    </LinearLayout>
+
+    <!-- Answer Options -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnAnswer1"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Murad II"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:background="@drawable/answer_button_normal"
+            android:layout_marginBottom="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            style="?android:attr/borderlessButtonStyle" />
+
+        <Button
+            android:id="@+id/btnAnswer2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Fatih Sultan Mehmed"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:background="@drawable/answer_button_normal"
+            android:layout_marginBottom="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            style="?android:attr/borderlessButtonStyle" />
+
+        <Button
+            android:id="@+id/btnAnswer3"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="I. Bayezid"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:background="@drawable/answer_button_normal"
+            android:layout_marginBottom="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            style="?android:attr/borderlessButtonStyle" />
+
+        <Button
+            android:id="@+id/btnAnswer4"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="I. Selim"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:background="@drawable/answer_button_normal"
+            android:layout_marginBottom="16dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            style="?android:attr/borderlessButtonStyle" />
+
+    </LinearLayout>
+
+    <!-- Next Question Button -->
+    <Button
+        android:id="@+id/btnNextQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Sonraki Soru"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/next_button_background"
+
+
+        android:layout_marginTop="16dp"
+        style="?android:attr/borderlessButtonStyle" />
+
+</LinearLayout> 

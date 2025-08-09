@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/modern_card_background"
+    android:padding="16dp"
+    android:layout_marginHorizontal="8dp">
+
+    <!-- Deck Name -->
+    <TextView
+        android:id="@+id/tvDeckName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Deck Name"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Deck Description -->
+    <TextView
+        android:id="@+id/tvDeckDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Deck description"
+        android:textColor="@color/text_hint"
+        android:textSize="14sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Question Count -->
+    <TextView
+        android:id="@+id/tvQuestionCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 questions"
+        android:textColor="@color/text_blue"
+        android:textSize="14sp"
+        android:textStyle="italic" />
+
+</LinearLayout> 

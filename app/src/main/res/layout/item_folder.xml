@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@android:color/transparent"
+    android:padding="16dp"
+    android:layout_marginHorizontal="0dp"
+    android:layout_marginVertical="0dp"
+    android:gravity="center_vertical"
+    android:descendantFocusability="blocksDescendants">
+
+    <!-- Book Icon (like flashcard sets) -->
+    <TextView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:text="📚"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:layout_marginEnd="16dp" />
+
+    <!-- Folder Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvFolderName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Folder Name"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvFolderDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Folder description"
+            android:textColor="@color/text_hint"
+            android:textSize="14sp"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+    </LinearLayout>
+
+    <!-- Deck Count Button (like flashcard sets) -->
+    <TextView
+        android:id="@+id/tvDeckCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 decks"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:background="@drawable/modern_blue_button_background"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        android:layout_marginStart="12dp" />
+
+</LinearLayout> 

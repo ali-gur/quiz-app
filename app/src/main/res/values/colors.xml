@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background Colors -->
+    <color name="background_dark">#151B26</color>
+    <color name="card_background">#4A5568</color>
+    
+    <!-- Button Colors -->
+    <color name="button_blue">#4299E1</color>
+    <color name="button_blue_pressed">#3182CE</color>
+    <color name="button_border">#4A5568</color>
+    <color name="button_background">#2D3748</color>
+    
+    <color name="input_background">#4A5568</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_blue">#4299E1</color>
+    <color name="text_success">#48BB78</color>
+    <color name="text_hint">#A0AEC0</color>
+    <color name="incorrect_red">#F56565</color>
+    
+    <!-- Quiz Answer Button Colors -->
+    <color name="answer_correct">#48BB78</color>
+    <color name="answer_correct_pressed">#38A169</color>
+    <color name="answer_incorrect">#F56565</color>
+    <color name="answer_incorrect_pressed">#E53E3E</color>
+    <color name="answer_normal">#4A5568</color>
+    <color name="answer_normal_pressed">#5A6B7D</color>
+    <color name="answer_disabled">#2D3748</color>
+    
+    <!-- Success Rate Colors -->
+    <color name="success_high">#48BB78</color>
+    <color name="success_medium">#ECC94B</color>
+    <color name="success_low">#F56565</color>
+    <color name="success_none">#A0AEC0</color>
+</resources>
